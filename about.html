@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>About Hudson MOT Centre & Garage | Harehills, Leeds</title>
+  <meta name="description" content="Learn about Hudson MOT Centre & Garage in Harehills, Leeds, your local MOT test centre and garage for servicing, vehicle repairs and hybrid battery diagnostics.">
+  <meta name="theme-color" content="#062f63">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="canonical" href="https://www.hudsonmotcentre.co.uk/about.html">
+  <meta property="og:title" content="About Hudson MOT Centre & Garage | MOT Leeds Harehills">
+  <meta property="og:description" content="Local garage in Harehills offering MOT Leeds services, car servicing, diagnostics and hybrid battery care.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.hudsonmotcentre.co.uk/about.html">
+  <meta property="og:image" content="https://www.hudsonmotcentre.co.uk/images/logo.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="About Hudson MOT Centre & Garage">
+  <meta name="twitter:description" content="Leeds garage offering MOT testing, vehicle repairs and hybrid battery support in Harehills.">
+  <style>
+    :root{
+      --blue:#062f63;
+      --blue2:#0a63b8;
+      --yellow:#ffc928;
+      --dark:#091827;
+      --light:#f6fbff;
+      --white:#fff;
+      --muted:#5d6b7a;
+      --green:#1bbf72;
+      --danger:#e64a3b;
+      --line:#e4edf6;
+      --shadow:0 16px 40px rgba(5,35,70,.16);
+      --radius:22px;
+      --container:1180px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--dark);background:#fff;line-height:1.55;padding-bottom:env(safe-area-inset-bottom)}
+    a{text-decoration:none;color:inherit}
+    img{max-width:100%;display:block}
+    button,input,select,textarea{font:inherit}
+    .container{width:min(var(--container),calc(100% - 36px));margin:auto}
+    .topbar{background:var(--dark);color:#fff;text-align:center;padding:9px 14px;font-size:14px}
+    .topbar strong{color:var(--yellow)}
+    header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:11px;min-width:0}
+    .logo{width:68px;height:68px;border-radius:16px;display:grid;place-items:center;background:#fff;border:1px solid var(--line);padding:4px;box-shadow:0 8px 20px rgba(10,99,184,.12);flex:0 0 auto;overflow:hidden}
+    .logo img{width:100%;height:100%;object-fit:cover;display:block}
+    .brand-copy strong{display:block;color:var(--blue);font-size:18px;line-height:1.1}
+    .brand-copy span{display:block;color:var(--muted);font-size:12px;margin-top:3px}
+    .desktop-nav{display:flex;align-items:center;gap:18px;font-weight:800;font-size:14px}
+    .desktop-nav a:hover{color:var(--blue2)}
+    .nav-actions{display:flex;gap:9px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:12px 18px;font-weight:900;cursor:pointer;white-space:nowrap;transition:.2s transform,.2s box-shadow}
+    .btn:hover{transform:translateY(-1px);box-shadow:0 10px 22px rgba(5,35,70,.18)}
+    .btn:focus-visible,.menu-btn:focus-visible,.desktop-nav a:focus-visible,.mobile-menu a:focus-visible{outline:3px solid rgba(10,99,184,.24);outline-offset:3px}
+    .btn-yellow{background:var(--yellow);color:#1d2730}
+    .btn-blue{background:var(--blue2);color:#fff}
+    .btn-green{background:var(--green);color:#fff}
+    .btn-outline{background:#fff;color:var(--blue);border:1px solid #cfdceb}
+    .menu-btn{display:none;border:0;background:var(--blue);color:#fff;border-radius:12px;padding:10px 13px;font-size:20px}
+    .mobile-menu{display:none;padding:0 0 15px;border-top:1px solid var(--line)}
+    .mobile-menu.open{display:grid}
+    .mobile-menu a{padding:12px 2px;font-weight:800;border-bottom:1px solid #edf2f7}
+    .hero{position:relative;overflow:hidden;background:radial-gradient(circle at 82% 12%,rgba(255,201,40,.34),transparent 27%),linear-gradient(135deg,#eef8ff 0%,#fff 44%,#e8f4ff 100%);padding:58px 0 46px}
+    .hero:after{content:"";position:absolute;right:-130px;top:90px;width:430px;height:430px;border-radius:50%;background:repeating-linear-gradient(45deg,rgba(10,99,184,.06) 0 8px,transparent 8px 18px)}
+    .hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:34px;align-items:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff6cf;color:#674f00;border:1px solid #ffe48e;border-radius:999px;padding:10px 16px;font-size:13px;font-weight:900}
+    h1{font-size:clamp(42px,4vw,62px);letter-spacing:-1.2px;color:var(--blue);margin:0 0 18px;line-height:1.01;font-weight:900}
+    h2{font-size:clamp(30px,4vw,48px);color:var(--blue);margin:0 0 12px;font-weight:900}
+    p{font-size:17px;color:var(--muted);margin:0}
+    .hero-sub{max-width:560px}
+    .hero-buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+    .hero-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px 30px;box-shadow:var(--shadow);min-height:380px;display:grid;gap:18px}
+    .hero-panel h2{font-size:28px;color:var(--blue);margin:0;font-weight:900}
+    .hero-image img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:16/10;object-fit:cover;margin-top:8px}
+    .hero-panel .stat-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}
+    .stat{background:var(--light);border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:8px}
+    .stat strong{font-size:18px;color:var(--blue)}
+    .stat span{color:var(--muted);font-size:14px}
+    section{padding:60px 0}
+    .section-title{text-align:center;max-width:860px;margin:0 auto 34px}
+    .content-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+    .feature-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:18px;min-height:100%}
+    .feature-card h3{color:var(--blue);margin:0;font-size:24px;font-weight:900}
+    .feature-card p{color:var(--muted);margin:0;line-height:1.6;flex:1}
+    .feature-card ul{padding-left:18px;margin:8px 0 0;color:var(--muted)}
+    .feature-card li{margin-bottom:10px;line-height:1.6}
+    .highlight-strip{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0;align-items:stretch}
+    .highlight-card{background:linear-gradient(135deg,var(--blue),#0c75d9);color:#fff;border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);display:flex;flex-direction:column;justify-content:center;min-height:180px}
+    .highlight-card strong{display:block;font-size:18px;margin-bottom:12px;font-weight:900}
+    .highlight-card p{margin:0;line-height:1.65;color:rgba(255,255,255,.92);font-size:15px}
+    .footer{background:var(--dark);color:#c8d8e7;padding:34px 0 110px}
+    .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:26px}
+    footer h3,footer strong{color:#fff;font-weight:900}
+    footer h3{font-size:18px;margin:0 0 14px}
+    footer p{margin:8px 0;line-height:1.6;font-size:15px}
+    .footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:24px;padding-top:18px;font-size:13px}
+    .mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:150;display:none;grid-template-columns:1fr 1fr;padding:9px 10px calc(9px + env(safe-area-inset-bottom));background:rgba(9,24,39,.97);gap:9px;box-shadow:0 -8px 25px rgba(0,0,0,.2)}
+    @media(max-width:1020px){.desktop-nav,.nav-actions{display:none}.menu-btn{display:block}.hero-grid,.content-grid,.highlight-strip{grid-template-columns:1fr}}
+    @media(max-width:700px){.container{width:min(100% - 24px,var(--container))}.topbar{font-size:12px;padding:8px 9px;line-height:1.4}.brand-copy strong{font-size:16px}.brand-copy span{display:none}.nav{min-height:68px;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:10px}.hero{display:block;padding:28px 0 24px;background:radial-gradient(circle at 20% 12%,rgba(255,201,40,.24),transparent 26%),linear-gradient(135deg,#eef8ff 0%,#fff 50%,#e8f4ff 100%)}.hero:after{display:none}.hero-grid{grid-template-columns:1fr;gap:20px}.eyebrow{margin-bottom:14px}.hero-buttons{display:grid;gap:10px}.hero-buttons .btn{width:100%;min-height:48px}.hero-panel{min-height:auto;padding:20px;border:1px solid rgba(10,99,184,.12);background:linear-gradient(145deg,#fff,#f4faff)}.hero-panel .stat-row{grid-template-columns:1fr;gap:10px}.hero-image img{aspect-ratio:4/3}.hero-sub{font-size:17px;line-height:1.5}section{padding:46px 0}.feature-card,.highlight-card{padding:20px}.brand{justify-content:flex-start;margin:0}.brand-copy{display:flex;flex-direction:column;align-items:flex-start;text-align:left}.menu-btn{margin-left:auto}.hero h1,.hero-sub,.section-title,.section-title h2,.section-title p,.hero-buttons,.hero-points,.feature-card,.highlight-card,.hero-panel,.hero-panel h2,.hero-panel p,.feature-card h3,.feature-card p,.hero-buttons .btn,.contact-line,.info-pill,.info-pill strong,.info-pill span{align-items:center;justify-content:center;text-align:center}.feature-card .icon{margin-left:auto;margin-right:auto}.feature-card ul{padding-left:0;list-style:none;display:grid;gap:8px;margin:0 auto;text-align:center}.section-title{margin-bottom:32px}.footer{padding-bottom:110px}.mobile-bar{display:grid}}
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <strong>Book or ask about services:</strong> Call / WhatsApp 07362 230071
+  </div>
+  <header>
+    <div class="container">
+      <div class="nav">
+        <a class="brand" href="index.html" aria-label="Hudson MOT Centre & Garage">
+          <span class="logo"><img src="images/logo.png" alt="Hudson MOT Centre logo" width="54" height="54"></span>
+          <span class="brand-copy">
+            <strong>Hudson MOT Centre & Garage</strong>
+            <span>MOT · Repairs · Tyres · Hybrid Batteries</span>
+          </span>
+        </a>
+        <nav class="desktop-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Services</a>
+          <a href="hybrid-batteries.html">Hybrid Batteries</a>
+          <a href="offers.html">Offers</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <a class="btn btn-blue" href="tel:+447362230071">Call Now</a>
+          <a class="btn btn-green" href="https://wa.me/447362230071?text=Hi%2C%20I%20need%20a%20service%20booking%20from%20Hudson%20MOT%20Centre." target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false">☰</button>
+      </div>
+      <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="hybrid-batteries.html">Hybrid Batteries</a>
+        <a href="offers.html">Offers</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">🚗 Local garage in Harehills</div>
+          <h1>About Hudson MOT Centre</h1>
+          <p class="hero-sub">A Leeds workshop built around honest advice, straightforward pricing and reliable local service for MOT, repair and hybrid battery customers.</p>
+          <div class="hero-buttons">
+            <a class="btn btn-blue" href="services.html">View Services</a>
+            <a class="btn btn-green" href="contact.html">Contact Us</a>
+          </div>
+        </div>
+        <aside class="hero-panel">
+          <h2>Trusted Local Garage Care</h2>
+          <p>Hudson MOT Centre serves Harehills and Leeds drivers with MOTs, repairs, tyres, diagnostics and specialist hybrid support.</p>
+          <div class="hero-image"><img src="images/garage-front.jpg" alt="Hudson MOT Centre garage front in Harehills, Leeds" loading="lazy"></div>
+          <div class="stat-row">
+            <div class="stat"><strong>Experienced team</strong><span>Technicians with practical garage experience and local vehicle knowledge.</span></div>
+            <div class="stat"><strong>Transparent quotes</strong><span>Clear prices and honest recommendations for any repair or service work.</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+    <section>
+      <div class="container">
+        <div class="section-title">
+          <h2>Our Values</h2>
+          <p>We keep things simple: reliable workmanship, helpful communication and fair local pricing.</p>
+        </div>
+        <div class="content-grid">
+          <article class="feature-card">
+            <h3>Customer-First Service</h3>
+            <p>We aim to make every interaction easy for drivers, with prompt booking replies and clear advice on what work is needed.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Workshop Expertise</h3>
+            <p>Our team handles MOTs, servicing, brakes, suspension, exhaust work, diagnostics and hybrid systems from one Leeds garage.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Local Support</h3>
+            <p>Hudson MOT Centre is based in Harehills and prioritises local motorists, taxi drivers and fleet customers across the city.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Hybrid Battery Focus</h3>
+            <p>We provide specialist hybrid health checks, battery assessment and replacement support for Toyota, Lexus and other models.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="light">
+      <div class="container">
+        <div class="section-title">
+          <h2>How We Work</h2>
+          <p>Clear steps to keep your vehicle roadworthy and minimise surprise costs.</p>
+        </div>
+        <div class="content-grid">
+          <article class="feature-card">
+            <h3>Book A Slot</h3>
+            <p>Use our contact page or WhatsApp to send your registration, service required and preferred day.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Inspect Your Vehicle</h3>
+            <p>We carry out MOT, servicing and diagnostic checks, then explain any recommended repairs clearly.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Agree The Work</h3>
+            <p>We confirm any repair costs before proceeding, so you only pay for agreed and necessary work.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Collect With Confidence</h3>
+            <p>When your vehicle is ready, we provide a summary of the work completed and any follow-up advice.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="container">
+        <div class="highlight-strip">
+          <div class="highlight-card">
+            <strong>Location</strong>
+            <p>Hudson MOT Centre is located at Unit 1 Hudson Rd, Harehills, Leeds LS9 7DX, with easy local access for MOT and repair bookings.</p>
+          </div>
+          <div class="highlight-card">
+            <strong>Booking approach</strong>
+            <p>We answer WhatsApp enquiries quickly and provide accurate availability for services, MOTs and hybrid diagnostics.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div class="mobile-bar" aria-label="Quick contact">
+    <a class="btn btn-blue" href="tel:+447362230071">Call Now</a>
+    <a class="btn btn-green" href="https://wa.me/447362230071?text=Hi%2C%20I%20need%20a%20service%20booking%20from%20Hudson%20MOT%20Centre." target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Hudson MOT Centre & Garage</h3>
+          <p>MOT testing, servicing, repairs, diagnostics and hybrid battery support in Harehills, Leeds.</p>
+        </div>
+        <div>
+          <strong>Address</strong>
+          <p>Unit 1 Hudson Rd<br>Harehills<br>Leeds LS9 7DX</p>
+        </div>
+        <div>
+          <strong>Contact</strong>
+          <p><a href="tel:+447362230071">07362 230071</a><br><a href="https://wa.me/447362230071" target="_blank" rel="noopener">WhatsApp Hudson</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 Hudson MOT Centre & Garage. Booking, pricing and service availability are subject to inspection and confirmation at the workshop.
+      </div>
+    </div>
+  </footer>
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      const isOpen = mobileMenu.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', String(isOpen));
+      menuBtn.textContent = isOpen ? '✕' : '☰';
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+        menuBtn.textContent = '☰';
+      });
+    });
+  </script>
+</body>
+</html>
